@@ -37,10 +37,6 @@
   margin: 0;
 }
 
-.announcement_eyebrow {
-  letter-spacing: .08em;
-  opacity: .8;
-}
 
 .announcement_heading {
   font-family: Syne, sans-serif;
@@ -88,10 +84,6 @@
   color: var(--base-color-neutral--white);
 }
 
-.announcement_sign {
-  margin-top: .5rem;
-  letter-spacing: .08em;
-}
 
 /* Gubben ligger ovanför mörkläggningen */
 .main-wrapper .section:first-child .image-6 {
